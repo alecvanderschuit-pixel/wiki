@@ -1059,6 +1059,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [booking.com](https://www.booking.com)
 - [Bubble Shooter](https://www.bubbleshooter.net/)
 - [Cloudbear](https://cloudbear.nl/) - [github](https://github.com/cbws)
+- [Cyso](https://cyso.com/) - [github](https://github.com/cyso)
 - [Dataswimmer](https://www.dataswimmer.com/)
 - [Datumprikker.nl](https://datumprikker.nl/)
 - [FindHotel](https://www.findhotel.net/)
